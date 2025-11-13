@@ -1,0 +1,63 @@
+[
+    {
+        "id": 1,
+        "title": "Kişisel Portfolyo",
+        "description": "Modern ve responsive tasarıma sahip kişisel portfolyo web sitesi. HTML, CSS ve JavaScript kullanılarak geliştirildi.",
+        "tech": ["HTML", "CSS", "JavaScript"],
+        "icon": "💼",
+        "image": "",
+        "github": "https://github.com/ibrahim/portfolio",
+        "demo": "#"
+    },
+    {
+        "id": 2,
+        "title": "Todo Uygulaması",
+        "description": "Kullanıcı dostu arayüze sahip görev yönetim uygulaması. Yerel depolama ile verilerinizi kaydedin.",
+        "tech": ["HTML", "CSS", "JavaScript", "LocalStorage"],
+        "icon": "✅",
+        "image": "",
+        "github": "https://github.com/ibrahim/todo-app",
+        "demo": "#"
+    },
+    {
+        "id": 3,
+        "title": "Hava Durumu API",
+        "description": "Gerçek zamanlı hava durumu bilgilerini gösteren web uygulaması. API entegrasyonu ile çalışır.",
+        "tech": ["HTML", "CSS", "JavaScript", "API"],
+        "icon": "🌤️",
+        "image": "",
+        "github": "https://github.com/ibrahim/weather-app",
+        "demo": "#"
+    },
+    {
+        "id": 4,
+        "title": "Hesap Makinesi",
+        "description": "Modern ve kullanıcı dostu arayüze sahip hesap makinesi uygulaması. Temel matematik işlemlerini yapabilir.",
+        "tech": ["HTML", "CSS", "JavaScript"],
+        "icon": "🔢",
+        "image": "",
+        "github": "https://github.com/ibrahim/calculator",
+        "demo": "#"
+    },
+    {
+        "id": 5,
+        "title": "Renk Paleti Oluşturucu",
+        "description": "Rastgele renk paletleri oluşturan ve hex kodlarını gösteren interaktif web uygulaması.",
+        "tech": ["HTML", "CSS", "JavaScript"],
+        "icon": "🎨",
+        "image": "",
+        "github": "https://github.com/ibrahim/color-palette",
+        "demo": "#"
+    },
+    {
+        "id": 6,
+        "title": "QR Kod Oluşturucu",
+        "description": "Metin veya URL'lerden QR kod oluşturan pratik web uygulaması.",
+        "tech": ["HTML", "CSS", "JavaScript", "QR API"],
+        "icon": "📱",
+        "image": "",
+        "github": "https://github.com/ibrahim/qr-generator",
+        "demo": "#"
+    }
+]
+
